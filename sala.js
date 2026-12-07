@@ -43,7 +43,7 @@ document.querySelectorAll('[data-sala="spettacolo"]').forEach(sala => {
 // I posti occupati vengono da posti.js.
 // =====================================================================
 
-const PREZZO_BIGLIETTO = 13; // intero; ridotto 10 € per under 18 e over 60
+const PREZZO_BIGLIETTO = 12; // intero (prezzi ATCL); ridotto 10 € per under 18 e over 65
 
 // Gli spettacoli dell'abbonamento e le loro date (aaaa-mm-gg): servono a capire
 // quali biglietti venduti bloccano ancora un posto per chi si abbona.
@@ -192,11 +192,11 @@ if (biglietto) {
         conto.textContent = `${liberi} ${liberi === 1 ? 'posto libero' : 'posti liberi'} su 78`;
       } else {
         etichetta.textContent = elencoPosti(scelti);
-        conto.textContent = `${n} ${n === 1 ? 'biglietto' : 'biglietti'} · ${n * PREZZO_BIGLIETTO} € interi (ridotto 10 € per under 18 e over 60)`;
+        conto.textContent = `${n} ${n === 1 ? 'biglietto' : 'biglietti'} · ${n * PREZZO_BIGLIETTO} € interi (ridotto 10 € per under 18 e over 65)`;
       }
       if (prenota) {
         prenota.href = linkWhatsApp(n
-          ? `${base} Posti scelti: ${elencoPosti(scelti)} (${n} ${n === 1 ? 'biglietto' : 'biglietti'}). Di cui ridotti (under 18 o over 60): `
+          ? `${base} Posti scelti: ${elencoPosti(scelti)} (${n} ${n === 1 ? 'biglietto' : 'biglietti'}). Di cui ridotti (under 18 o over 65): `
           : `${base} Numero di posti: `);
         prenota.textContent = n ? `Prenota ${n === 1 ? 'il posto' : `${n} posti`} su WhatsApp` : 'Prenota su WhatsApp';
       }
