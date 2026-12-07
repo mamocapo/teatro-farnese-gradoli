@@ -148,9 +148,9 @@ section.blocco { padding: 104px 0; }
 .abbonamento .etichetta { color: var(--peperino); }
 .abbonamento blockquote { margin: 16px 0 0; font-family: var(--serif); font-size: clamp(28px, 3.4vw, 38px); line-height: 1.2; color: var(--blu); }
 .abbonamento blockquote em { color: var(--oro-scuro); }
-.prezzi { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 36px 0 28px; max-width: 440px; }
-.prezzo { background: var(--crema); border-radius: 8px; padding: 22px 24px; box-shadow: 0 0 0 1px var(--filo); }
-.prezzo strong { display: block; font-family: var(--serif); font-weight: 500; font-size: 52px; line-height: 1; color: var(--blu); }
+.prezzi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 36px 0 28px; max-width: 520px; }
+.prezzo { background: var(--crema); border-radius: 8px; padding: 20px 18px; box-shadow: 0 0 0 1px var(--filo); }
+.prezzo strong { display: block; font-family: var(--serif); font-weight: 500; font-size: 44px; line-height: 1; color: var(--blu); }
 .prezzo span { display: block; margin-top: 8px; color: var(--peperino); font-size: 14px; line-height: 1.35; }
 .prezzo.evidenza { background: var(--blu); box-shadow: none; }
 .prezzo.evidenza strong { color: var(--oro-chiaro); }
@@ -332,3 +332,9 @@ dl.info dd { margin: 0; }
 
 /* "da annunciare" sul blu dell'apertura */
 .apertura-spettacolo .da-annunciare { color: var(--crema); opacity: .8; }
+
+/* Titoli molto lunghi (es. Il giorno che sono morta…) */
+.apertura-spettacolo h1.titolo-lungo { font-size: clamp(34px, 4.2vw, 56px); line-height: 1.08; }
+@media (max-width: 720px) { .apertura-spettacolo h1.titolo-lungo { font-size: clamp(28px, 8vw, 40px); } }
+.prezzo strong { white-space: nowrap; }
+@media (max-width: 520px) { .prezzi { gap: 8px; } .prezzo { padding: 16px 12px; } .prezzo strong { font-size: 30px; } .prezzo span { font-size: 13px; } }

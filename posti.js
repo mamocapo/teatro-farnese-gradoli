@@ -19,7 +19,7 @@ const ABBONAMENTI = [
 
 const VENDUTI = {
   'la-tovaglia-di-trilussa': [],
-  'ero-l-ultima-luce': [],
+  'il-giorno-che-sono-morta': [],
   'novecento': [],
   'animal-farm': [],
   'flora-e-li-mariti-sua': [],
